@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,"Normal input (SAMPLE-0001: value 42, threshold 60)",NORMAL,NORMAL,PASS,practice-data.csv row SAMPLE-0001; processed-sensor-data.csv
+T02,Empty input (zero data records),EMPTY_INPUT_REJECTED,EMPTY_INPUT_REJECTED,PASS,validation_evidence.txt: empty-input check; no output rows are processed
+T03,Missing value (synthetic SYN-001),MISSING_DATA,MISSING_DATA,PASS,synthetic-test-inputs.csv row SYN-001; explicit MISSING_DATA result
+T04,Out-of-range value (synthetic SYN-002: 75 > 60),OUT_OF_RANGE,OUT_OF_RANGE,PASS,synthetic-test-inputs.csv row SYN-002; explicit OUT_OF_RANGE result
